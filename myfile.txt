@@ -1,0 +1,4 @@
+Nama		: Belicia Sinuhaji
+NIM		: 2482020
+Email		: 2482020@unai.edu
+Mata Kuliah	: Pemrograman Berbasis Objek - SI
